@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muzammil Niazi - Web Developer & Automation Engineer</title>
+  <meta name="description" content="Freelance web developer based in Pakistan. Building e-commerce stores, custom web applications, and n8n workflow automations for businesses.">
+  <meta name="author" content="Muzammil Niazi">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://muzammilniazi.dev/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muzammilniazi.dev/">
+  <meta property="og:title" content="Muzammil Niazi - Web Developer & Automation Engineer">
+  <meta property="og:description" content="E-commerce stores, online ordering systems, and n8n workflow automation. Based in Pakistan.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230c0c0a'/><text x='50%' y='65%' font-size='50' font-family='serif' fill='%23f5f0e8' text-anchor='middle'>MN</text></svg>">
+
+  <!-- Google Fonts: Newsreader (Editorial Serif), Inter (Sans), JetBrains Mono (Technical) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Three.js for 3D WebGL Background -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://muzammilniazi.dev/#person",
+        "name": "Muzammil Niazi",
+        "jobTitle": "Web Developer & Workflow Automation Engineer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lahore",
+          "addressCountry": "PK"
+        },
+        "email": "muzamilk144553@gmail.com",
+        "url": "https://muzammilniazi.dev/",
+        "sameAs": [
+          "https://github.com/MNiazi4",
+          "https://www.linkedin.com/in/muzammil-khan-25501026b/",
+          "https://wa.me/923092040165"
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- WebGL Background Canvas -->
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+
+  <!-- Fixed Floating WhatsApp Button (Bottom Right) -->
+  <a href="https://wa.me/923092040165" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" aria-label="Chat on WhatsApp">
+    <svg class="wa-icon" viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984 0 1.764.459 3.487 1.333 5.006L2 22l5.12-1.336a9.96 9.96 0 004.887 1.28h.005c5.505 0 9.987-4.478 9.989-9.985.001-2.668-1.034-5.176-2.919-7.062A9.914 9.914 0 0012.012 2zm.005 18.291h-.004a8.28 8.28 0 01-4.221-1.154l-.303-.18-3.136.819.835-3.056-.197-.314a8.274 8.274 0 01-1.27-4.417c.002-4.568 3.72-8.282 8.291-8.282 2.215 0 4.296.862 5.86 2.428a8.23 8.23 0 012.423 5.859c-.002 4.569-3.719 8.285-8.278 8.285zm4.542-6.208c-.249-.125-1.474-.727-1.703-.81-.229-.083-.396-.125-.562.125-.166.249-.645.81-.791.977-.146.166-.291.187-.54.062-.249-.125-1.053-.388-2.006-1.238-.742-.662-1.242-1.48-1.388-1.729-.146-.249-.015-.384.109-.508.112-.112.249-.291.374-.437.125-.146.166-.249.249-.416.083-.166.042-.312-.021-.437-.062-.125-.562-1.352-.77-1.85-.203-.487-.41-.421-.562-.429l-.478-.008c-.166 0-.437.062-.666.312-.229.249-.874.853-.874 2.081 0 1.228.895 2.413 1.019 2.58.125.166 1.763 2.693 4.272 3.776.597.257 1.063.41 1.426.526.599.191 1.144.164 1.575.1.48-.072 1.474-.603 1.683-1.186.208-.583.208-1.082.146-1.186-.062-.104-.229-.166-.478-.291z"/>
+    </svg>
+    <span class="wa-tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="layout-wrapper">
+
+    <!-- Metadata Status Bar -->
+    <header class="status-bar" aria-label="System metadata and quick contacts">
+      <div class="status-group">
+        <span class="status-item">LOC: Lahore, PK</span>
+        <span class="status-item" id="pkt-time">TIME: PKT --:--</span>
+      </div>
+      <div class="status-group">
+        <span class="status-item status-active">
+          <span class="status-dot"></span> AVAILABLE FOR PROJECTS
+        </span>
+        <nav class="status-links" aria-label="Header social links">
+          <a href="https://github.com/MNiazi4" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="icon-link">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/muzammil-khan-25501026b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="icon-link">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.7a1.63 1.63 0 100 3.26 1.63 1.63 0 000-3.26z"/>
+            </svg>
+          </a>
+          <a href="mailto:muzamilk144553@gmail.com" aria-label="Send Email" class="icon-link">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <!-- Hero Section -->
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-meta-row">
+          <span class="meta-label">MUZAMMIL NIAZI</span>
+          <span class="meta-label">DEVELOPER & AUTOMATION</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-headline">
+          I build online stores your customers can order from and systems that don't need a developer for every small change.
+        </h1>
+
+        <p class="hero-subtext">
+          Web developer based in Pakistan. I build e-commerce sites, ordering systems, and, where it's useful, the automation behind them, so you're not stuck calling a developer every time something needs to change.
+        </p>
+      </section>
+
+      <!-- Section 01: Selected Work -->
+      <section id="work" class="content-section" aria-labelledby="work-heading">
+        <div class="section-label">
+          <span>01</span>
+          <span>SELECTED WORK</span>
+        </div>
+
+        <div class="work-list">
+
+          <!-- Project 1: Wanderjackets -->
+          <article class="work-item">
+            <div class="work-item-header">
+              <h2 class="work-title">
+                <a href="https://wander-jackets-wordpress.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Wanderjackets ↗
+                </a>
+              </h2>
+              <span class="work-tag">Headless WordPress / Next.js</span>
+            </div>
+            <p class="work-summary">
+              Full leather-goods e-commerce storefront with product catalogs organized by category (jackets, backpacks, purses, belts, accessories) and a custom-order upload flow for bespoke leather requests. Built with WordPress as the backend content engine and a high-performance Next.js custom frontend deployed on Vercel.
+            </p>
+            <div class="work-meta">
+              <span>STOREFRONT & E-COMMERCE ARCHITECTURE</span>
+              <a href="https://wander-jackets-wordpress.vercel.app/" target="_blank" rel="noopener noreferrer" class="meta-link">
+                wander-jackets-wordpress.vercel.app
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: HungryBoys -->
+          <article class="work-item">
+            <div class="work-item-header">
+              <h2 class="work-title">
+                <a href="https://hungryboys.live" target="_blank" rel="noopener noreferrer">
+                  HungryBoys ↗
+                </a>
+              </h2>
+              <span class="work-tag">React / Node.js</span>
+            </div>
+            <p class="work-summary">
+              Campus food and grocery ordering platform replacing traditional phone inquiries. University students select their campus location, browse real-time menus from nearby restaurants and hostel marts, add items to cart, and submit instant online delivery orders.
+            </p>
+            <div class="work-meta">
+              <span>CAMPUS DELIVERY PLATFORM</span>
+              <a href="https://hungryboys.live" target="_blank" rel="noopener noreferrer" class="meta-link">
+                hungryboys.live
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Dr. Maryam Rana -->
+          <article class="work-item featured-client-item">
+            <div class="work-item-header">
+              <h2 class="work-title">
+                <a href="https://www.drmaryamraana.com" target="_blank" rel="noopener noreferrer">
+                  Dr. Maryam Rana Clinic ↗
+                </a>
+              </h2>
+              <span class="work-tag tag-accent">Client Project</span>
+            </div>
+            <p class="work-summary">
+              Official website for an active Obstetrics & Gynaecology medical practice in Pakistan. Designed for clarity and patient trust, helping visitors learn about clinical specializations, consultation schedules, and practice contact channels.
+            </p>
+            <div class="work-meta">
+              <span>HEALTHCARE CLINIC WEBSITE</span>
+              <a href="https://www.drmaryamraana.com" target="_blank" rel="noopener noreferrer" class="meta-link">
+                drmaryamraana.com
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: Bag End Lodge -->
+          <article class="work-item">
+            <div class="work-item-header">
+              <h2 class="work-title">
+                <a href="https://bag-end-lodge.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Bag End Lodge ↗
+                </a>
+              </h2>
+              <span class="work-tag">Web App / Booking</span>
+            </div>
+            <p class="work-summary">
+              Themed hospitality and booking site demonstrating custom brand presentation outside e-commerce: featuring room details, photo galleries, guest inquiries, and direct reservation workflows for a boutique lodging business.
+            </p>
+            <div class="work-meta">
+              <span>HOSPITALITY SITE</span>
+              <a href="https://bag-end-lodge.vercel.app/" target="_blank" rel="noopener noreferrer" class="meta-link">
+                bag-end-lodge.vercel.app
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Section 02: Other Projects -->
+      <section id="other-projects" class="content-section" aria-labelledby="other-projects-heading">
+        <div class="section-label">
+          <span>02</span>
+          <span>OTHER PROJECTS</span>
+        </div>
+
+        <p class="section-intro">
+          More builds and open-source code synced live from <a href="https://github.com/MNiazi4" target="_blank" rel="noopener noreferrer" class="text-link">GitHub @MNiazi4</a>.
+        </p>
+
+        <div id="github-container" class="github-list-container">
+          <div class="github-loading-text">Loading projects...</div>
+        </div>
+      </section>
+
+      <!-- Section 03: Process -->
+      <section id="process" class="content-section" aria-labelledby="process-heading">
+        <div class="section-label">
+          <span>03</span>
+          <span>HOW I WORK</span>
+        </div>
+
+        <div class="process-list">
+          <div class="process-row">
+            <span class="process-num">01.</span>
+            <div class="process-content">
+              <h3 class="process-title">We talk about what's slowing your business down</h3>
+              <p class="process-desc">
+                Taking orders, managing stock, or answering the same customer questions repeatedly. Plain conversations without jargon to pinpoint manual bottlenecks.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-row">
+            <span class="process-num">02.</span>
+            <div class="process-content">
+              <h3 class="process-title">I build the site or system and set up automation</h3>
+              <p class="process-desc">
+                Building a clean, fast website and connecting n8n workflows behind it so orders, notification emails, and spreadsheets update automatically without manual typing.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-row">
+            <span class="process-num">03.</span>
+            <div class="process-content">
+              <h3 class="process-title">You get a walkthrough and ongoing support</h3>
+              <p class="process-desc">
+                I show you step-by-step how to manage your site. This isn't a handoff-and-disappear setup. I remain available for updates whenever needed.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 04: Skills & Toolkit -->
+      <section id="skills" class="content-section" aria-labelledby="skills-heading">
+        <div class="section-label">
+          <span>04</span>
+          <span>SKILLS & TOOLKIT</span>
+        </div>
+
+        <div class="skills-list">
+          <div class="skill-group">
+            <h3 class="cap-title">FRONTEND</h3>
+            <p class="cap-text">React, Vite, HTML5, CSS3, Tailwind CSS, JavaScript (ES6+)</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="cap-title">BACKEND</h3>
+            <p class="cap-text">Node.js, Express.js, REST APIs, Firebase Functions</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="cap-title">DATABASES</h3>
+            <p class="cap-text">MongoDB, Firebase, PostgressSql, Mysql</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="cap-title">AUTOMATION</h3>
+            <p class="cap-text">n8n, Workflow Design, Webhook Integration</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="cap-title">DEPLOYMENT</h3>
+            <p class="cap-text">Vercel, Firebase Hosting, Cloudinary, Git &amp; GitHub</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 05: Contact -->
+      <section id="contact" class="content-section" aria-labelledby="contact-heading">
+        <div class="section-label">
+          <span>05</span>
+          <span>CONTACT</span>
+        </div>
+
+        <div class="contact-block">
+          <h2 class="contact-title">Let's build or automate your business online.</h2>
+          <p class="contact-body">
+            Based in Pakistan (Lahore & remote). I work with local business owners directly: fast communication, practical solutions, and no middleman agencies.
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="site-footer">
+      <span>© <span id="current-year">2026</span> Muzammil Niazi</span>
+      <span>Lahore, Pakistan</span>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
