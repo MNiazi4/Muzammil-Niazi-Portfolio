@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://muzammilniazi.dev/sitemap.xml
+Sitemap: https://muzammil-niazi-portfolio.vercel.app/sitemap.xml
